@@ -7,7 +7,7 @@ import Shop from './components/pages/Shop'
 import Contact from './components/pages/Contact'
 import About from './components/pages/About'
 import ProductDetails from './components/layout/ProductDetails'
-import Cart from './components/layout/cart'
+import Cart from './components/layout/Cart'
 
 
 function App() {
