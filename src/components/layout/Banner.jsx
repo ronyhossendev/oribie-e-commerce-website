@@ -2,7 +2,7 @@ import React from 'react'
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import Slider from "react-slick";
-import Image from '../common/image';
+import Image from '../common/Image';
 import banner from '/src/assets/banner.png';
 import NextArrow from '../common/NextArrow';
 import PrevArrow from '../common/PrevArrow';
